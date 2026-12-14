@@ -31,7 +31,7 @@ app.post('/addstudent',async(req,res)=>{
     });await student.save();
     res.send('Student data saved successfully');
 });
-//start server
+//Start Server 
 app.listen(3000, () => {
     console.log('Server started on port 3000');
 });
