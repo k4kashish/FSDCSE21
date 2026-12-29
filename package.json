@@ -1,24 +1,26 @@
 {
   "name": "backend_cse_21",
   "version": "1.0.0",
-  "description": "",
+  "description": "A collection of backend development assignments, classroom practice, and small projects completed as part of the CSE 21 coursework.",
   "main": "a1.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/harshitmlzs15-code/FSD_CSE21.git"
+    "url": "git+https://github.com/k4kashish/FSDCSE21.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/harshitmlzs15-code/FSD_CSE21/issues"
+    "url": "https://github.com/k4kashish/FSDCSE21/issues"
   },
-  "homepage": "https://github.com/harshitmlzs15-code/FSD_CSE21#readme",
+  "homepage": "https://github.com/k4kashish/FSDCSE21#readme",
   "dependencies": {
-    "@types/node": "^26.2.0"
+    "@types/node": "^26.2.0",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.7"
   }
 }
